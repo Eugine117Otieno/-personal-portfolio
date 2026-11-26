@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Eugine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">EUGINE<span>.</span></h2>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+</header>
+
+<section class="page-section contact-section">
+    <p class="tag">LET'S CONNECT</p>
+    <h1>Contact <span>Me</span></h1>
+
+    <p class="subtitle">
+        Have an idea, a project or want to connect?
+        Feel free to reach out.
+    </p>
+
+    <div class="contact-card">
+        <div class="contact-item">
+            <h3>📧 Email</h3>
+            <p>otieno117eugine@gmail.com</p>
+        </div>
+
+        <div class="contact-item">
+            <h3>📍 Location</h3>
+            <p>Kenya</p>
+        </div>
+
+        <div class="contact-item">
+            <h3>💡 Interests</h3>
+            <p>Technology, Coding & Innovation</p>
+        </div>
+    </div>
+
+    <form class="contact-form" onsubmit="sendMessage(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Write your message..." required></textarea>
+
+        <button class="btn" type="submit">Send Message</button>
+    </form>
+
+    <p id="formMessage"></p>
+</section>
+
+<footer>
+    <p>© 2026 Eugine | Personal Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
